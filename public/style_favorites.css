@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins";
+    background-image: url(/webbackground.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.logoatas {
+    align-items: center;
+    display: flex;
+    color: white;
+}
+
+.logoatas img {
+    width: 50px;
+    height: auto;
+    padding: 20px;
+}
+
+.logoatas h2 {
+    font-weight: 400;
+}
+
+.logoatas a {
+    text-decoration: none;
+    color: white;
+}
+
+.profile-direct {
+    box-sizing: border-box;
+    width: auto;
+    height: 32px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: white;
+    color: #001560;
+    text-align: center;
+    border-radius: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-direct a {
+    color: #001560;
+}
+
+nav {
+    background: linear-gradient(to bottom, #001560, transparent);
+    display: flex;
+    height: 100px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+nav ul li {
+    margin-right: 50px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav ul li a :hover {
+    font-weight: 900;
+    text-decoration: underline;
+}
+
+.container {
+    background-color: white;
+    width: 100%;
+    height: 100vh;
+    padding: 40px;
+}
+
+.container {
+    width: 100%;
+    background-color: white;
+    height: auto;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.texts {
+    text-align: center;
+    color: #001560;
+    margin-bottom: 60px;
+}
+
+.container-destination {
+    box-sizing: border-box;
+    display: flex;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.container ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+}
+
+.container ul li {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: auto;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.container ul li a {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+
+.container ul li a img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.content-preview {
+    padding: 20px;
+}
+
+.header-destination {
+    font-size: 18px;
+    font-weight: bold;
+    color: #001560;
+    margin-bottom: 8px;
+}
+
+.header-destination {
+    color: #001560;
+    text-decoration: none;
+}
+
+.remove-favorite button {
+    box-sizing: border-box;
+    width: 150px;
+    height: 32px;
+    border-radius: 32px;
+    border: none;
+    font-family: "Poppins";
+    background-color: #ff002f;
+    color: #fff;
+    text-align: center;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.remove-favorite button:active {
+    color: #ff002f;
+    background-color: white;
+    border: 2px solid #ff002f;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.kembalitext {
+    padding: 40px;
+    text-align: center;
+}
+
+.footer {
+    width: 100%;
+    height: auto;
+    background-color: #212637;
+    color: white;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.column-row li a {
+    color: rgb(141, 142, 163);
+    text-decoration: none;
+}
+
+.column-row li a:hover {
+    color: #FFFFFF;
+    transition: opacity 0.5s ease;
+}
+
+.column-row li {
+    margin-bottom: 20px;
+}
+
+.column-row h4 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.social-media-container {
+    display: flex;
+}
+
+.social-media img {
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.social-media {
+    width: 48px;
+    height: 48px;
+    margin: 0 10px 10px 10px;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    object-fit: cover;
+    align-items: center;
+    justify-content: center;
+}
+
+.else {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 30px;
+    margin-top: 0;
+    margin-bottom: 60px;
+}
+
+.else img {
+    width: 400px;
+    height: 400px;
+}
+
+.else-butt {
+    margin: 10px;
+}

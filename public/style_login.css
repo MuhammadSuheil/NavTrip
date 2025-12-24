@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logoatas {
+    align-items: center;
+    display: flex;
+    color: white;
+}
+
+.logoatas img {
+    width: 50px;
+    height: auto;
+    padding: 20px;
+}
+
+nav {
+    background: linear-gradient(to bottom, #001560, transparent);
+    display: flex;
+    height: 100px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+body {
+    font-family: "Poppins";
+    background-image: url(/webbackground.png);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.back {
+    position: absolute;
+    top: 20px;
+    left: 80px;
+    width: 200px;
+    height: 50px;
+}
+
+.back a {
+    text-decoration: none;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-align: center;
+    height: 50px;
+}
+
+.back h1:hover {
+    background-color: #001560;
+    text-align: center;
+    border-radius: 32px;
+}
+
+.container {
+    width: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 32px rgba(0, 0, 0, 0.3);
+}
+
+.container form {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 20px 20px 20px;
+    gap: 16px;
+}
+
+.texts {
+    text-align: center;
+    margin: 40px;
+    color: rgb(0, 14, 93);
+}
+
+.logo-login {
+    width: 80px;
+    height: 80px;
+    margin-top: 20px;
+}
+
+.logo-login img {
+    width: 80px;
+    height: auto;
+}
+
+.container form input {
+    width: 300px;
+    height: 32px;
+    border-radius: 32px;
+    padding: 16px;
+    outline: none;
+    border: none;
+    background-color: rgb(233, 233, 233);
+}
+
+.container form button {
+    width: auto;
+    height: 32px;
+    border-radius: 32px;
+    border: none;
+    background-color: rgb(255, 0, 51);
+    font-family: "Poppins";
+    color: white;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.visibility {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.visibility img {
+    position: absolute;
+    width: 16px;
+    height: auto;
+    right: 20px;
+}
+
+.belum p {
+    color: rgb(0, 14, 93);
+}
+
+.notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 9999;
+}

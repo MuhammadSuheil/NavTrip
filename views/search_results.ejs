@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav Trip | Search Results </title>
+    <link rel="icon" href="/logoweb.png">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/style_search_result.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logoatas">
+            <img src="/logoweb.png" alt="">
+            <a href="/">
+                <h2>Nav Trip</h2>
+            </a>
+        </div>
+        <ul>
+            <li><a href="/destinations">Tours</a></li>
+            <li><a href="/favorites">Favourite</a></li>
+            <li>
+                <% if (user) { %>
+                    <div class="profile-direct">
+                        <a href="/profile">
+                            <%= user.name %>
+                        </a>
+                    </div>
+                    <li><a href="/logout">Log Out</a></li>
+                    <% } else { %>
+                        <a href="/login">Login</a>
+                        <% } %>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1 class="hasil">Hasil Pencarian untuk "
+            <%= query %>"</h1>
+        <% if (results.length > 0) { %>
+            <ul>
+                <% results.forEach(destination => { %>
+                    <li class="container-destination">
+                        <a href="/destination/<%= encodeURIComponent(destination.nama) %>">
+                            <img src="<%=destination.fotoutama%>" alt="">
+                            <div class="content-preview">
+                                <strong class="header-destination"><%= destination.nama %></strong>
+                                <p>
+                                    <%= destination.alamat %>
+                                </p>
+                                <div id="notification" class="notification"></div>
+                                <% if (user) { %>
+                                    <form class="favorite-form" action="/add-favorite" method="POST">
+                                        <input type="hidden" name="destination_id" value="<%= destination.id %>">
+                                        <input type="hidden" name="redirect_to" value="/destinations">
+                                        <button type="submit">Tambah ke Favorit</button>
+                                    </form>
+                                    <% } %>
+                            </div>
+                        </a>
+                    </li>
+                    <% }) %>
+            </ul>
+            <% } else { %>
+                <div class="else">
+                    <img src="/planee.png" alt="">
+                    <p>Tidak ada hasil untuk pencarian "
+                        <%= query %>"</p>
+                    <% } %>
+
+                        <a href="/">Kembali ke Beranda</a>
+                </div>
+    </div>
+    <footer class="footer">
+        <div class="row">
+            <div class="column">
+                <div class="column-row">
+                    <h4>NavTrip</h4>
+                    <ul>
+                        <li>
+                            <a href="">About us</a>
+                        </li>
+                        <li>
+                            <a href="">Our Services</a>
+                        </li>
+                        <li>
+                            <a href="">Privacy Policy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="column">
+                <div class="column-row">
+                    <h4>Get help</h4>
+                    <ul>
+                        <li>
+                            <a href="">FAQ</a>
+                        </li>
+                        <li>
+                            <a href="">Blog</a>
+                        </li>
+                        <li>
+                            <a href="">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="column">
+                <div class="column-row">
+                    <h4>Follow Us</h4>
+                    <ul class="social-media-container">
+                        <li>
+                            <a href="">
+                                <div class="social-media">
+                                    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111774.png" alt="">
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <div class="social-media">
+                                    <img src="https://www.edigitalagency.com.au/wp-content/uploads/Instagram-logo-PNG-black-medium-size.png" alt="">
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <div class="social-media">
+                                    <img src="https://logos-world.net/wp-content/uploads/2023/08/X-Logo.png" alt="">
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

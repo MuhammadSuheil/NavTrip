@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav Trip | Login</title>
+    <link rel="icon" href="/logoweb.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style_login.css">
+</head>
+
+<body>
+    <div class="back">
+        <a href="/">
+            <h1>
+                < Go back</h1>
+        </a>
+    </div>
+    <div class="container">
+        <div class="logo-login">
+            <img src="/logoweb.png" alt="">
+        </div>
+        <div class="texts">
+            <h1>Login</h1>
+            <p>Login for better experience</p>
+        </div>
+        <form action="/login" method="POST">
+            <input type="email" name="email" placeholder="Email" required>
+            <div class="visibility">
+                <input type="password" name="password" placeholder="Password" required id="password">
+                <img src="/eye-close.png" alt="" id="eyeicon">
+            </div>
+            <button type="submit">Login</button>
+            <div class="error-message">
+                <% if (typeof error !== "undefined") { %>
+                    <p style="color: red; font-size: 12px;">
+                        <%= error %>
+                    </p>
+                    <% } %>
+            </div>
+        </form>
+        <div class="belum">
+            <p>Belum punya akun?<a href="/register"> Klik disini!</a></p>
+        </div>
+        <script src="/passwordvisibility.js"></script>
+    </div>
+</body>
+
+</html>

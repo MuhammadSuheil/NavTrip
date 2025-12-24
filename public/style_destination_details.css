@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Poppins";
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+
+.logoatas {
+    align-items: center;
+    display: flex;
+    color: white;
+}
+
+.logoatas img {
+    width: 50px;
+    height: auto;
+    padding: 20px;
+}
+
+.logoatas h2 {
+    font-weight: 400;
+}
+
+.logoatas a {
+    text-decoration: none;
+    color: white;
+}
+
+.profile-direct {
+    box-sizing: border-box;
+    width: auto;
+    height: 32px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: white;
+    color: #001560;
+    text-align: center;
+    border-radius: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-direct a {
+    color: #001560;
+}
+
+nav {
+    background: linear-gradient(to bottom, #001560, transparent);
+    display: flex;
+    height: 100px;
+    align-items: center;
+    padding: 0 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+nav ul li {
+    margin-right: 50px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav ul li a :hover {
+    font-weight: 900;
+    text-decoration: underline;
+}
+
+.container {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    color: #ffffff;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-text h1 {
+    margin-top: 80px;
+    font-size: 48px;
+}
+
+.container-text h4 {
+    font-weight: 400;
+}
+
+.container-text {
+    width: 50%;
+    text-align: justify;
+}
+
+.deskripsi {
+    margin: 60px 0;
+}
+
+.favorite-form button {
+    box-sizing: border-box;
+    width: 150px;
+    height: 32px;
+    border-radius: 32px;
+    border: none;
+    font-family: "Poppins";
+    background-color: #2252ff;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+}
+
+.favorite-form button:active {
+    color: white;
+    background-color: transparent;
+    border: 2px solid #2252ff;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.tips {
+    width: 100%;
+    height: auto;
+    padding: 40px;
+    background-color: #FFFFFF;
+    color: #001560;
+    margin-top: 60px;
+    padding-top: 120px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.tips-tips {
+    margin-top: 80px;
+}
+
+.tips-container-right {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.container-right {
+    display: flex;
+    padding: 40px 150px;
+    box-sizing: border-box;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-right img {
+    width: 700px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+.texts-right {
+    width: 300px;
+    height: 400px;
+    border-radius: 16px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: left;
+    color: #001560;
+    gap: 20px;
+}
+
+.texts-right h2 {
+    margin-bottom: 15px;
+}
+
+.texts-left h2 {
+    margin-bottom: 15px;
+}
+
+.tips-container-left {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.container-left {
+    display: flex;
+    padding: 40px 150px;
+    box-sizing: border-box;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-left img {
+    width: 700px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-sizing: border-box;
+}
+
+.texts-left {
+    width: 300px;
+    height: 400px;
+    border-radius: 16px;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: right;
+    color: #001560;
+    gap: 20px;
+}
+
+.footer {
+    width: 100%;
+    height: auto;
+    background-color: #212637;
+    color: white;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.column-row li a {
+    color: rgb(141, 142, 163);
+    text-decoration: none;
+}
+
+.column-row li a:hover {
+    color: #FFFFFF;
+    transition: opacity 0.5s ease;
+}
+
+.column-row li {
+    margin-bottom: 20px;
+}
+
+.column-row h4 {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.social-media-container {
+    display: flex;
+}
+
+.social-media img {
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.social-media {
+    width: 48px;
+    height: 48px;
+    margin: 0 10px 10px 10px;
+    background-color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    object-fit: cover;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    /* Hijau untuk sukses */
+    color: #fff;
+    border-radius: 5px;
+    display: none;
+    z-index: 1000;
+}
+
+.notification.error {
+    background-color: #f44336;
+    /* Merah untuk error */
+}
+
+.notification.show {
+    display: block;
+}
+
+
+/* FIXED WAVE */

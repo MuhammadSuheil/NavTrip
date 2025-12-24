@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nav Trip</title>
+    <link rel="icon" href="/logoweb.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/style_index.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logoatas">
+            <img src="/logoweb.png" alt="">
+            <a href="/">
+                <h2>Nav Trip</h2>
+            </a>
+        </div>
+        <ul>
+            <li><a href="/destinations">Tours</a></li>
+            <li><a href="/favorites">Favourite</a></li>
+            <li>
+                <% if (user) { %>
+                    <div class="profile-direct">
+                        <a href="/profile">
+                            <%= user.name %>
+                        </a>
+                    </div>
+                    <li><a href="/logout">Log Out</a></li>
+                    <% } else { %>
+                        <a href="/login">Login</a>
+                        <% } %>
+        </ul>
+    </nav>
+    <section class="hero">
+        <div class="container-hero">
+            <h1>Welcome to NavTrip</h1>
+            <p>your online trip navigator</p>
+            <div class="search-bar-input">
+                <form action="/search" method="GET">
+                    <input class="searchbar" type="searchbar" name="query" placeholder="Where are we going?">
+                    <button type="submit"><i class="fa fa-search" aria-hidden="true"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="about">
+        <div class="custom-shape-divider-bottom-1731434173">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M985.66,92.83C906.67,72,823.78,31,743.84,14.19c-82.26-17.34-168.06-16.33-250.45.39-57.84,11.73-114,31.07-172,41.86A600.21,600.21,0,0,1,0,27.35V120H1200V95.8C1132.19,118.92,1055.71,111.31,985.66,92.83Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="info_nav">
+            <h2>What is NavTrip??</h2>
+            <p>Welcome to NavTrip, your trusted companion for exploring the most captivating destinations. Whether you're a seasoned traveler or planning your first adventure, our website is here to help you discover the beauty, culture, and hidden gems
+                on the place you want to go. <br><br>We offer curated travel guides that provide detailed insights into the must-see attractions, local landmarks, and cultural hotspots, making your journey easier and more enjoyable. From historical sites
+                to natural wonders, our goal is to inspire and inform, helping you plan a trip that perfectly matches your interests. <br><br>At NavTrip, we believe in creating memorable experiences for every traveler. Our guides are designed to give
+                you all the essential information, from practical tips to exciting things to do, ensuring your visit is seamless and enriching. Start your adventure with us today!
+            </p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?q=80&w=1968&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" class="image_about">
+    </section>
+    <footer class="footer">
+        <div class="row">
+            <div class="column">
+                <div class="column-row">
+                    <h4>NavTrip</h4>
+                    <ul>
+                        <li>
+                            <a href="">About us</a>
+                        </li>
+                        <li>
+                            <a href="">Our Services</a>
+                        </li>
+                        <li>
+                            <a href="">Privacy Policy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="column">
+                <div class="column-row">
+                    <h4>Get help</h4>
+                    <ul>
+                        <li>
+                            <a href="">FAQ</a>
+                        </li>
+                        <li>
+                            <a href="">Blog</a>
+                        </li>
+                        <li>
+                            <a href="">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="column">
+                <div class="column-row">
+                    <h4>Follow Us</h4>
+                    <ul class="social-media-container">
+                        <li>
+                            <a href="">
+                                <div class="social-media">
+                                    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111774.png" alt="">
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <div class="social-media">
+                                    <img src="https://www.edigitalagency.com.au/wp-content/uploads/Instagram-logo-PNG-black-medium-size.png" alt="">
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <div class="social-media">
+                                    <img src="https://logos-world.net/wp-content/uploads/2023/08/X-Logo.png" alt="">
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
